@@ -37,8 +37,10 @@ async def user_control(stop_event):
 async def main():
   stop_event = asyncio.Event()
   found_files = []
-  search_path = os.path.expanduser("/etc")
-  extension = ".conf"
+  # C:\\Windows
+  # /etc
+  search_path = "C:\\Windows"
+  extension = ".dll"
 
   start_time = time.perf_counter()
 
